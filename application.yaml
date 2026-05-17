@@ -1,0 +1,7 @@
+eth:
+  rpcUrl: https://1rpc.io/sepolia
+  # rpcUrl: http://127.0.0.1:8545
+  wss: wss://eth-sepolia.g.alchemy.com/v2/HWju9Nix8Y7NwXbnFNJPm
+
+sender:
+  privateKey: "f5c4b8c9095d657731c8a5113f8c43312a5581bc87f6e6765c9bfb960bf88acd"
